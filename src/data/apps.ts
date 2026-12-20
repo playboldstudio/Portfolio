@@ -5,6 +5,7 @@ export interface AppInfo {
   id: string
   name: string
   category: string
+  packageName?: string
   tagline?: string
   description: string
   tags: string[]
