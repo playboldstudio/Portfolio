@@ -42,7 +42,9 @@ export function AppCatalogueProvider({ children }: { children: ReactNode }) {
         if (cause instanceof Error && cause.name === 'AbortError') return
         setError(true)
       })
-      .finally(() => setLoading(false))
+      .finally(() => {
+        if (!controller.signal.aborted) setLoading(false)
+      })
 
     return () => controller.abort()
   }, [])
