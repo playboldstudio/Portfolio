@@ -22,7 +22,8 @@
       "instagramHandle": "@promptlyaiapp",
       "accent": "promptly",
       "show": true,
-      "order": 1
+      "order": 1,
+      "packageName": "com.playboldstudio.promptlyai"
     },
     {
       "id": "farmer-friend",
@@ -43,7 +44,8 @@
       "instagramHandle": "@farmerfriend.app",
       "accent": "farmer",
       "show": true,
-      "order": 2
+      "order": 2,
+      "packageName": "com.playboldstudio.farmerfriend"
     }
   ]
 }
