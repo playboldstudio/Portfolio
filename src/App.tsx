@@ -5,20 +5,8 @@ import { About } from './components/About'
 import { CallToAction } from './components/CallToAction'
 import { Footer } from './components/Footer'
 import { useReveal } from './hooks/useReveal'
-
+import { AppCatalogueProvider } from './hooks/AppCatalogue'
 export default function App() {
   useReveal()
-
-  return (
-    <>
-      <Navbar />
-      <main>
-        <Hero />
-        <Apps />
-        <About />
-        <CallToAction />
-      </main>
-      <Footer />
-    </>
-  )
+  return <AppCatalogueProvider><Navbar /><main><Hero /><Apps /><About /><CallToAction /></main><Footer /></AppCatalogueProvider>
 }
